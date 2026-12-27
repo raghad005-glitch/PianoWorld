@@ -1,0 +1,1586 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+/* إلغاء الهوامش الافتراضية وجعل الحشو داخل العرض */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5ead8;
+    color: #4b3020;
+    font-family: Georgia, serif;
+    padding: 0.5rem;
+}
+
+/* شكل الأقسام الكبيرة (إطار ذهبي وزوايا دائرية) */
+.about,
+.pianists,
+.types-section,
+.community,
+.virtual-piano {
+    background-color: #f8eddd;
+    border: 0.125rem solid #c5a16a;
+    border-radius: 1.5625rem;
+}
+
+/* المسافة بين الأقسام */
+.pianists,
+.types-section,
+.community,
+.virtual-piano {
+    margin-top: 1rem;
+}
+
+/* خط عناوين الأقسام (خط مزخرف) */
+.about-content h2,
+.pianists-heading h2,
+.types-heading h2,
+.community-heading h2,
+.piano-heading h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #70451f;
+}
+
+.about-content h2,
+.pianists-heading h2,
+.types-heading h2 {
+    font-size: 3.4rem;
+}
+
+.community-heading h2,
+.piano-heading h2 {
+    font-size: 3rem;
+}
+
+/* الخط الفاصل تحت عنوان القسم */
+.heading-line {
+    width: 13.75rem;
+    height: 0.0625rem;
+    background-color: #c5a16a;
+    margin: 1.25rem auto;
+}
+
+
+/* ==========================================
+   2. الهيدر
+   ========================================== */
+
+.header {
+    position: sticky;              /* يبقى ثابتاً أعلى الصفحة عند التمرير */
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8eddd;
+    padding: 0.9rem 5%;
+    border: 0.125rem solid #c5a16a;
+    border-bottom: 0.0625rem solid #b18a55;
+}
+
+/* الشعار */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: 1.45rem;
+    font-weight: bold;
+    color: #70451f;
+}
+
+.logo img {
+    width: 2.5rem;
+    height: 2.5rem;
+    object-fit: contain;
+}
+
+/* روابط القائمة */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #493326;
+    font-size: 0.875rem;
+    padding: 0.625rem;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #a77932;
+}
+
+/* الأيقونات على يمين الهيدر */
+.icons {
+    display: flex;
+    gap: 0.9rem;
+    font-size: 1.4rem;
+    color: #593b27;
+}
+
+.icons a {
+    color: #70451f;
+    font-size: 1.6rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.icons a:hover {
+    color: #b28a4b;
+    transform: scale(1.1);
+}
+
+
+/* ==========================================
+   3. الواجهة (Hero)
+   ========================================== */
+
+.hero {
+    height: 35rem;
+    background-image: url("assets/images/صالون\ كلاسيكي\ فاخر\ ببيانو\ ذهبي\ مزخرف.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 3.125rem;
+    border: 0.125rem solid #c5a16a;
+}
+
+.hero-content {
+    backdrop-filter: blur(0.125rem);
+    margin-left: 3.125rem;
+    color: #573721;
+    max-width: 25rem;
+}
+
+.hero-content h1 {
+    display: inline-block;
+    color: #573721;
+    overflow: hidden;
+    font-size: 4rem;
+    font-style: italic;
+    margin-bottom: 0.75rem;
+}
+
+.hero-content p {
+    font-size: 1.125rem;
+    margin-bottom: 0.3rem;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5625rem;
+    background-color: #80552c;
+    color: #fff3d9;
+    text-decoration: none;
+    border: 0.125rem solid #c9a66b;
+    border-radius: 1.5625rem;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #b28a4b;
+}
+
+
+/* ==========================================
+   4. قسم About
+   ========================================== */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5625rem;
+    padding: 1.25rem;
+}
+
+/* الصف العلوي: فيديو + نص + مميزات */
+.about-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5625rem;
+}
+
+.about-image video {
+    width: 100%;
+    height: 11.25rem;
+    object-fit: cover;
+    border: 0.125rem solid #ad8750;
+    border-start-start-radius: 50%;
+}
+
+.about-content h3 {
+    font-size: 0.95rem;
+    margin-bottom: 0.625rem;
+}
+
+.about-content p {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+}
+
+/* زر Learn More */
+.learn-btn {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.45rem 1.375rem;
+    border: 0.0625rem solid #987044;
+    border-radius: 1.25rem;
+    text-decoration: none;
+    color: #684625;
+}
+
+.learn-btn:hover {
+    background-color: #e9d3ae;
+}
+
+/* مميزات البيانو (88 مفتاح، 3 دواسات...) */
+.piano-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.125rem;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.feature-icon {
+    font-size: 1.875rem;
+    color: #a47a39;
+}
+
+.feature h3 {
+    font-size: 0.95rem;
+}
+
+.feature p {
+    font-size: 0.75rem;
+    margin-top: 0.3rem;
+}
+
+/* البطاقات الأربع في الأسفل */
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.feature-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f5e8d4;
+    border: 1px solid #c5a46d;
+    border-radius: 12px;
+    transition: 0.5s ease;
+}
+
+.feature-card span {
+    font-size: 30px;
+    color: #b18b48;
+}
+
+.feature-card h3 {
+    color: #493222;
+    margin-bottom: 5px;
+}
+
+.feature-card p {
+    color: #735b43;
+    font-size: 13px;
+}
+
+.feature-card:hover {
+    background: #ead7b8;
+    border-color: #a77b32;
+    transform: translateY(-5px);
+}
+
+
+/* ==========================================
+   5. قسم العازفين
+   ========================================== */
+
+.pianists,
+.types-section {
+    padding: 3rem 2rem;
+}
+
+.pianists-heading {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.pianists-heading p {
+    font-size: 1.05rem;
+    margin-top: 0.3rem;
+}
+
+/* صف البطاقات */
+.pianists-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* البطاقة: صورة فقط، وعند المرور تتسع وتظهر التفاصيل */
+.pianist-card {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    height: 23rem;
+    overflow: hidden;
+    background-color: #fff5e8;
+    border: 0.125rem solid #c5a16a;
+    border-radius: 1.875rem;
+    transition: 0.5s ease;
+}
+
+.pianist-card:hover {
+    flex-grow: 4;
+    transform: scale(1.03);
+    box-shadow: 0 0 1.5rem #feb84f;
+    z-index: 2;
+}
+
+.pianist-image {
+    flex: 0 0 100%;
+    height: 100%;
+    min-width: 0;
+    transition: flex-basis 0.5s ease;
+}
+
+.pianist-card:hover .pianist-image {
+    flex-basis: 40%;
+}
+
+.pianist-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* التفاصيل: مخفية حتى يمرّ المؤشر على البطاقة */
+.pianist-details {
+    flex: 0 0 0;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0;
+    background-color: #f8eddd;
+    color: #493326;
+    opacity: 0;
+    transition: 0.5s ease;
+}
+
+.pianist-card:hover .pianist-details {
+    flex: 1;
+    padding: 1.2rem;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.pianist-details h3 {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #70451f;
+    line-height: 1.4;
+}
+
+.pianist-details .years {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.pianist-bio {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0.5rem 0;
+}
+
+.pianist-details .small-line {
+    width: 65%;
+    height: 0.08rem;
+    background-color: #c5a16a;
+    margin: 0.5rem auto;
+}
+
+/* عنوان Famous Works */
+.pianist-details h4 {
+    background-color: #c5a16a;
+    color: #493326;
+    text-align: center;
+    padding: 0.6rem;
+    border-radius: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.pianist-details ul {
+    list-style: none;
+}
+
+.pianist-details li {
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+/* مشغّل الصوت */
+.pianist-details audio {
+    width: 100%;
+    height: 2.5rem;
+    margin-top: 0.7rem;
+    accent-color: #a47a39;
+    border-radius: 20px;
+}
+
+
+/* ==========================================
+   6. قسم أنواع البيانو (الكتاب المقلوب)
+   ========================================== */
+
+.types-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.types-heading p {
+    font-size: 1.05rem;
+    margin-top: 0.5rem;
+}
+
+/* الأب المباشر للأوراق: عليه perspective ووحدات cqw
+   (كل القياسات داخل الكتاب نسبة من عرضه، فيكبر ويصغر كله معاً) */
+.book-container {
+    position: relative;
+    width: 100%;
+    container-type: inline-size;
+    perspective: 1800px;
+    --w: 0.43;                      /* عرض الصفحة الواحدة من عرض الكتاب */
+}
+
+.book-container > img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* أزرار الاختيار المخفية (هي التي تتحكم بالتقليب) */
+.book-container input[type="radio"] {
+    display: none;
+}
+
+/* الصفحة اليسرى الثابتة (أول نوع) */
+.bk-base {
+    position: absolute;
+    top: 0;
+    left: calc((0.5 - var(--w)) * 100%);
+    width: calc(var(--w) * 100%);
+    height: 100%;
+    z-index: 0;
+}
+
+/* ترتيب الأوراق قبل التقليب (الأولى فوق) + تأخير متدرج لكل ورقة */
+.bk-leaf1 { z-index: 40; --back: 0.3s;  --fwd: 0s;    }
+.bk-leaf2 { z-index: 30; --back: 0.15s; --fwd: 0.15s; }
+.bk-leaf3 { z-index: 20; --back: 0s;    --fwd: 0.3s;  }
+.bk-leaf4 { z-index: 10; }
+
+/* الورقة: تدور حول كعب الكتاب */
+.bk-leaf {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: calc(var(--w) * 100%);
+    height: 100%;
+    transform-origin: left center;
+    transform-style: preserve-3d;
+    /* حركة الرجوع */
+    transition: transform 1.1s ease-in-out var(--back, 0s),
+                z-index 0s calc(var(--back, 0s) + 0.55s);
+}
+
+/* وجها الورقة: خلفيتهما قطعة من صورة الكتاب نفسها */
+.bk-face {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    color: #573721;
+    background-image: url("assets/images/كتاب عتيق مفتوح بزخارف ذهبية.png");
+    background-repeat: no-repeat;
+    background-size: 232.56% 100%;  /* = 100% ÷ 0.43 */
+}
+
+/* الوجه الأمامي = النصف الأيمن من صورة الكتاب */
+.bk-front {
+    background-position: 87.72% 0;
+}
+
+/* الظهر = النصف الأيسر (مقلوب ليظهر صحيحاً بعد التقليب) */
+.bk-back {
+    transform: rotateY(180deg);
+    background-position: 12.28% 0;
+}
+
+/* التقليب للأمام: عند اختيار نوع تنقلب الأوراق التي قبله */
+#t2:checked ~ .bk-leaf1,
+#t3:checked ~ .bk-leaf1,
+#t4:checked ~ .bk-leaf1 {
+    transform: rotateY(-180deg);
+    z-index: 1;
+    transition: transform 1.1s ease-in-out var(--fwd, 0s),
+                z-index 0s calc(var(--fwd, 0s) + 0.55s);
+}
+
+#t3:checked ~ .bk-leaf2,
+#t4:checked ~ .bk-leaf2 {
+    transform: rotateY(-180deg);
+    z-index: 2;
+    transition: transform 1.1s ease-in-out var(--fwd, 0s),
+                z-index 0s calc(var(--fwd, 0s) + 0.55s);
+}
+
+#t4:checked ~ .bk-leaf3 {
+    transform: rotateY(-180deg);
+    z-index: 3;
+    transition: transform 1.1s ease-in-out var(--fwd, 0s),
+                z-index 0s calc(var(--fwd, 0s) + 0.55s);
+}
+
+/* ----- محتوى الصفحة اليسرى ----- */
+
+.bk-lpage {
+    height: 100%;
+    padding: 8cqw 3cqw 1cqw 3cqw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.bk-lpage h2 {
+    font-size: 2.2cqw;
+    margin-bottom: 1.2cqw;
+}
+
+.bk-lpage h3 {
+    font-size: 1.7cqw;
+    color: #70451f;
+    margin: 1.2cqw 0;
+}
+
+.bk-main {
+    width: 84%;
+    aspect-ratio: 1.9 / 1;
+    object-fit: cover;
+    border: 1px solid #c5a16a;
+    border-radius: 1cqw;
+}
+
+/* الصور المصغّرة (أنواع البيانو) */
+.bk-thumbs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8cqw;
+    width: 90%;
+    margin-top: auto;               /* تنزل لأسفل الصفحة */
+    margin-bottom: 12cqw;
+}
+
+.bk-thumb {
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #c5a16a;
+    border-radius: 1cqw;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.bk-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.bk-thumb:hover {
+    transform: translateY(-5px);
+}
+
+.bk-thumb.active {
+    border: 2px solid #a77932;
+}
+
+/* ----- محتوى الصفحة اليمنى ----- */
+
+.bk-rpage {
+    padding: 8cqw 5cqw 1cqw 3cqw;
+}
+
+.bk-rpage h2 {
+    font-size: 2.2cqw;
+    margin-bottom: 1.5cqw;
+}
+
+.bk-rpage p {
+    font-size: 1.3cqw;
+    line-height: 1.6;
+    margin-bottom: 1.5cqw;
+}
+
+.bk-rpage h3 {
+    font-size: 1.6cqw;
+    margin: 1.5cqw 0;
+}
+
+.bk-rpage ul {
+    padding-left: 2cqw;
+}
+
+.bk-rpage li {
+    font-size: 1.3cqw;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   7. قسم المشاركات (شريط الفيديوهات)
+   ========================================== */
+
+.community {
+    padding: 2rem 3%;
+    overflow: hidden;
+}
+
+.community-heading {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.community-heading h2 {
+    margin-bottom: 0.4rem;
+}
+
+.community-heading p {
+    color: #755b43;
+    font-size: 1rem;
+}
+
+/* حاوية الشريط: زر يسار + الفيديوهات + زر يمين */
+.carousel-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    max-width: 75rem;
+    margin: auto;
+}
+
+/* الشريط القابل للتمرير أفقياً (بدون شريط تمرير ظاهر) */
+.video-carousel {
+    display: flex;
+    gap: 1.2rem;
+    width: 100%;
+    padding: 0.5rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.video-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+/* بطاقة الفيديو: ثلاث بطاقات في الصف */
+.video-card {
+    flex: 0 0 calc((100% - 2.4rem) / 3);
+    min-width: 0;
+    background: #fff7ec;
+    border: 1px solid #c5a66f;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    scroll-snap-align: start;
+    transition: 0.3s;
+}
+
+.video-card:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.4rem 1rem rgba(92, 57, 27, 0.15);
+}
+
+.video-thumbnail {
+    width: 100%;
+    height: 11rem;
+    background: #21170f;
+}
+
+.video-thumbnail video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* معلومات الفيديو */
+.video-info {
+    padding: 0.8rem 0.9rem 0.5rem;
+}
+
+.video-info h3 {
+    font-size: 1.1rem;
+    color: #70451f;
+    margin-bottom: 0.4rem;
+}
+
+.video-info p {
+    font-size: 0.9rem;
+    color: #59391f;
+    margin-bottom: 0.3rem;
+}
+
+.video-info span {
+    font-size: 0.8rem;
+    color: #80684e;
+}
+
+/* أزرار البطاقة (إعجاب، تعليق، مشاركة) */
+.video-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.5rem 0.8rem 0.8rem;
+}
+
+.video-actions button {
+    flex: 1;
+    padding: 0.5rem 0.4rem;
+    background: #f1e1c8;
+    color: #70451f;
+    border: 1px solid #c5a16a;
+    border-radius: 2rem;
+    font-family: Georgia, serif;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.video-actions button:hover {
+    background: #80552c;
+    color: #fff5e8;
+}
+
+/* زرّا السهم لتحريك الشريط */
+.carousel-btn {
+    flex-shrink: 0;
+    width: 2.7rem;
+    height: 2.7rem;
+    background: #80552c;
+    color: #fff5e8;
+    border: 1px solid #c5a16a;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 2;
+}
+
+.carousel-btn:hover {
+    background: #b28a4b;
+    transform: scale(1.1);
+}
+
+/* النقاط تحت الشريط */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.carousel-dots button {
+    width: 0.6rem;
+    height: 0.6rem;
+    background: #d5bd91;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-dots button.active {
+    background: #80552c;
+    transform: scale(1.3);
+}
+
+/* زر "شارك عزفك" السفلي */
+.share-bottom {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.share-bottom p {
+    color: #755b43;
+    margin-bottom: 0.8rem;
+}
+
+.share-btn {
+    display: inline-block;
+    padding: 0.7rem 1.6rem;
+    background: #80552c;
+    color: #fff3d9;
+    text-decoration: none;
+    border: 2px solid #c5a16a;
+    border-radius: 2rem;
+    transition: 0.3s;
+}
+
+.share-btn:hover {
+    background: #b28a4b;
+    transform: translateY(-0.2rem);
+}
+
+
+/* ==========================================
+   8. البيانو التفاعلي
+   ========================================== */
+
+.virtual-piano {
+    padding: 2rem;
+    text-align: center;
+}
+
+.piano-heading p {
+    margin: 0.4rem 0 1rem;
+}
+
+/* أزرار Play Mode / Learn Mode */
+.piano-controls {
+    display: flex;
+    justify-content: center;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.mode-btn,
+.song-controls button {
+    padding: 0.6rem 1.3rem;
+    background: #f5e4c9;
+    color: #70451f;
+    border: 1px solid #c5a16a;
+    border-radius: 2rem;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+.mode-btn.active,
+.song-controls button {
+    background: #80552c;
+    color: #fff5e8;
+}
+
+/* أدوات اختيار الأغنية (تظهر في وضع التعلّم فقط) */
+.song-controls {
+    display: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.song-controls.show {
+    display: flex;
+}
+
+.song-controls select {
+    max-width: 100%;
+    padding: 0.6rem;
+    background: #fff5e8;
+    color: #573721;
+    border: 1px solid #c5a16a;
+    border-radius: 1rem;
+}
+
+/* رسالة النوتة / نهاية الأغنية */
+.current-note {
+    min-height: 2rem;
+    margin: 1rem;
+    color: #80552c;
+    font-weight: bold;
+}
+
+/* لوحة المفاتيح */
+.piano-keyboard {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 13rem;
+    padding: 0.35rem;
+    background: #493326;
+    border: 3px solid #c5a16a;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.white-key {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 0.8rem;
+    background: linear-gradient(to bottom, #fffdf8, #e9dfcf);
+    color: #573721;
+    border: 1px solid #9c8669;
+    border-radius: 0 0 0.4rem 0.4rem;
+    cursor: pointer;
+    user-select: none;
+    z-index: 1;
+}
+
+/* المفاتيح السوداء: موضعها يُحسب بالـ JavaScript */
+.black-key {
+    position: absolute;
+    top: 0;
+    width: 5%;
+    height: 62%;
+    background: linear-gradient(to right, #222, #555, #111);
+    border: 1px solid #111;
+    border-radius: 0 0 0.3rem 0.3rem;
+    cursor: pointer;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+/* المفتاح المضغوط أو المضاء في وضع التعلّم */
+.white-key.active,
+.white-key.highlight {
+    background: #e7bd72;
+}
+
+.black-key.active,
+.black-key.highlight {
+    background: #a77932;
+}
+
+.white-key:active,
+.black-key:active {
+    background: #d9ae68;
+}
+
+/* بطاقتا الإرشاد تحت البيانو */
+.piano-guide {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+.piano-guide > div {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.piano-guide span {
+    font-size: 2rem;
+    color: #a77932;
+}
+
+.piano-guide h4 {
+    color: #70451f;
+}
+
+.piano-guide p {
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+}
+
+
+/* ==========================================
+   9. الفوتر
+   ========================================== */
+
+.piano-footer {
+    width: 100%;
+    padding: 2.5rem 8% 1rem;
+    background-image: url("assets/images/root.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #57351e;
+}
+
+/* الشعار + التواصل */
+.footer-content {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-brand img {
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+}
+
+.footer-brand h2 {
+    font-size: 1.8rem;
+    color: #70421f;
+}
+
+.footer-contact {
+    transform: translateX(-2rem);
+    text-align: center;
+}
+
+.footer-contact h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.footer-contact > a {
+    color: #57351e;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* أيقونات التواصل الاجتماعي */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+}
+
+.social-links a {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #70421f;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border: 1px solid #b98239;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #b98239;
+    color: #fff;
+    transform: translateY(-0.25rem);
+}
+
+/* حقوق النشر */
+.footer-bottom {
+    width: 85%;
+    margin: 2rem auto 0;
+    padding-top: 1rem;
+    border-top: 1px solid #c99a54;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+
+/* ==========================================
+   10. صفحة إدارة المستخدمين
+   ========================================== */
+
+.users-section {
+    width: 85%;
+    max-width: 55rem;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background-color: #f8eddd;
+    border: 0.0625rem solid #c5a16a;
+    border-radius: 1.5rem;
+    text-align: center;
+    box-shadow: 0 0.5rem 1.5rem rgba(92, 57, 27, 0.12);
+}
+
+.users-heading h2 {
+    font-size: 2.8rem;
+    color: #70451f;
+    margin-bottom: 0.5rem;
+}
+
+.users-heading h3 {
+    font-size: 1.5rem;
+    color: #80552c;
+    margin-bottom: 0.5rem;
+}
+
+.users-heading p {
+    color: #755b43;
+    margin-bottom: 1.5rem;
+}
+
+.users-heading .heading-line {
+    width: 10rem;
+    height: 0.12rem;
+    margin: 1.5rem auto;
+}
+
+/* نموذج إضافة مستخدم */
+.user-form {
+    max-width: 35rem;
+    margin: auto;
+}
+
+.user-form input,
+#searchUser {
+    display: block;
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1rem;
+    background-color: #fffaf2;
+    color: #4b3020;
+    border: 0.0625rem solid #c5a16a;
+    border-radius: 2rem;
+    font-family: Georgia, serif;
+    font-size: 1rem;
+}
+
+#addUser {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #80552c;
+    color: #fff5e8;
+    border: 0.0625rem solid #c5a16a;
+    border-radius: 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#addUser:hover {
+    background-color: #b28a4b;
+}
+
+/* البحث وقائمة المستخدمين */
+#searchUser {
+    max-width: 35rem;
+    margin: 1.5rem auto;
+}
+
+#usersList {
+    max-width: 35rem;
+    margin: 1rem auto;
+}
+
+.user-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #fff7ec;
+    border: 0.0625rem solid #c5a16a;
+    border-radius: 1rem;
+}
+
+.user-info {
+    text-align: left;
+    color: #70451f;
+}
+
+.user-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.user-actions button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.edit-user {
+    background-color: #d9b879;
+    color: #4b3020;
+}
+
+.delete-user {
+    background-color: #80552c;
+    color: #fff;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: #80552c;
+    text-decoration: none;
+}
+
+.back-home:hover {
+    color: #b28a4b;
+}
+
+
+/* ==========================================================
+   11. الشاشات الصغيرة (Media Queries)
+   مرتبة من الأكبر إلى الأصغر
+   ========================================================== */
+
+/* ---------- التابلت (حتى 60rem) ---------- */
+
+@media (max-width: 60rem) {
+
+    /* About */
+    .about-top {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .piano-features {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .about-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* المشاركات: بطاقتان في الصف */
+    .community-heading h2 {
+        font-size: 2.5rem;
+    }
+
+    .video-card {
+        flex: 0 0 calc((100% - 1.2rem) / 2);
+    }
+
+    .video-thumbnail {
+        height: 10rem;
+    }
+}
+
+
+/* ---------- الموبايل (حتى 48rem) ---------- */
+
+@media (max-width: 48rem) {
+
+    body {
+        padding: 0.25rem;
+    }
+
+    /* الهيدر: يلتف على سطرين ولا يبقى ثابتاً */
+    .header {
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.4rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .logo img {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .navbar {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.15rem;
+    }
+
+    .navbar a {
+        font-size: 0.68rem;
+        padding: 0.3rem;
+    }
+
+    .icons {
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: center;
+        margin-left: 0.5rem;
+    }
+
+    .icons a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.3rem;
+    }
+
+    /* Hero */
+    .hero {
+        height: 22rem;
+        padding: 1rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    /* About */
+    .about {
+        padding: 0.8rem;
+    }
+
+    .about-top {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-image video {
+        height: 12rem;
+    }
+
+    .about-content h2,
+    .pianists-heading h2 {
+        font-size: 2.5rem;
+    }
+
+    .piano-features {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    /* العازفون: البطاقات تحت بعضها والتفاصيل ظاهرة دائماً */
+    .pianists {
+        padding: 1.5rem 0.7rem;
+    }
+
+    .pianists-container {
+        flex-direction: column;
+    }
+
+    .pianist-card {
+        width: 100%;
+        height: 15rem;
+        flex: none;
+    }
+
+    .pianist-image {
+        flex: 0 0 35%;
+        width: 35%;
+    }
+
+    .pianist-details {
+        flex: 1;
+        padding: 0.5rem;
+        opacity: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    .pianist-details h3 {
+        font-size: 0.8rem;
+    }
+
+    .pianist-bio,
+    .pianist-details li {
+        font-size: 0.65rem;
+    }
+
+    .pianist-details audio {
+        height: 2rem;
+    }
+
+    /* إلغاء حركة التكبير عند المرور على الموبايل */
+    .pianist-card:hover {
+        flex-grow: 0;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .pianist-card:hover .pianist-image {
+        flex-basis: 35%;
+    }
+
+    /* أنواع البيانو */
+    .types-section {
+        padding: 1.5rem 0.5rem;
+    }
+
+    .types-heading h2 {
+        font-size: 2.3rem;
+    }
+
+    /* المشاركات: بطاقة واحدة تقريباً في الصف */
+    .community {
+        padding: 1.5rem 0.7rem;
+    }
+
+    .community-heading p {
+        font-size: 0.85rem;
+    }
+
+    .carousel-container {
+        gap: 0.4rem;
+    }
+
+    .video-card {
+        flex: 0 0 85%;
+    }
+
+    .video-thumbnail {
+        height: 11rem;
+    }
+
+    .carousel-btn {
+        width: 2.2rem;
+        height: 2.2rem;
+        font-size: 0.9rem;
+    }
+
+    .video-actions button {
+        font-size: 0.7rem;
+    }
+
+    .share-bottom {
+        margin-top: 1rem;
+    }
+
+    /* البيانو التفاعلي */
+    .virtual-piano {
+        padding: 1rem 0.5rem;
+    }
+
+    .piano-heading h2 {
+        font-size: 1.6rem;
+    }
+
+    .piano-heading p {
+        font-size: 0.75rem;
+    }
+
+    .piano-controls {
+        gap: 0.3rem;
+    }
+
+    .mode-btn {
+        padding: 0.5rem 0.8rem;
+        font-size: 0.75rem;
+    }
+
+    .piano-keyboard {
+        height: 9rem;
+    }
+
+    .white-key {
+        font-size: 0.7rem;
+        padding-bottom: 0.5rem;
+    }
+
+    .piano-guide {
+        flex-direction: column;
+        padding: 0.5rem;
+    }
+
+    /* الفوتر */
+    .piano-footer {
+        padding: 2rem 5% 1rem;
+    }
+
+    .footer-content {
+        width: 100%;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-brand {
+        justify-content: center;
+    }
+
+    .footer-brand h2 {
+        font-size: 1.5rem;
+    }
+
+    .footer-contact h3 {
+        font-size: 1.1rem;
+    }
+
+    .footer-contact > a {
+        font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+        width: 100%;
+        font-size: 0.8rem;
+    }
+}
+
+
+/* ---------- صفحة المستخدمين (حتى 40rem) ---------- */
+
+@media (max-width: 40rem) {
+
+    .users-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .user-card {
+        flex-direction: column;
+    }
+}
+
+
+/* ---------- الموبايل الصغير (حتى 35rem) ---------- */
+
+@media (max-width: 35rem) {
+
+    .hero {
+        height: 19rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.1rem;
+    }
+}

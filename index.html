@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Piano World</title>
+
+    <!-- أيقونات Font Awesome (أيقونة المستخدم + أيقونات التواصل) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- ملف التنسيق (يحمّل خط Great Vibes بنفسه عبر @import) -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         1. الهيدر (الشعار + القائمة + أيقونة المستخدم)
+         ========================================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <img src="assets/images/أيقونة بيانو فاخر بني وذهبي.png" alt="Piano World Logo">
+            <span>Piano World</span>
+        </div>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#pianists">Pianists</a>
+            <a href="#masterpieces">Masterpieces</a>
+            <a href="#types">Types</a>
+            <a href="#play">Play</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- أيقونة تفتح صفحة إدارة المستخدمين -->
+        <div class="icons">
+            <a href="users.html" title="User Management">
+                <i class="fa-regular fa-circle-user"></i>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         2. الواجهة الرئيسية (Hero)
+         ========================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>The Piano</h1>
+
+            <p>More than an instrument...</p>
+            <p>It's a story of emotions.</p>
+
+            <a href="#about" class="hero-btn">Discover More →</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         3. قسم About
+         ========================================== -->
+
+    <section class="about" id="about">
+
+        <!-- الصف العلوي: فيديو + نص + مميزات -->
+        <div class="about-top">
+
+            <div class="about-image">
+                <video autoplay muted loop playsinline>
+                    <source src="assets/vid/5816888995992314702.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="about-content">
+
+                <h2>About the Piano</h2>
+
+                <h3>A unique instrument with a rich history.</h3>
+
+                <p>
+                    The piano is a versatile musical instrument
+                    that can express the softest emotions and
+                    the most powerful sounds.
+
+                    It was invented around 1700 by Bartolomeo
+                    Cristofori, and has since become one of the
+                    most beloved instruments in the world.
+                </p>
+
+                <a href="#" class="learn-btn">Learn More</a>
+
+            </div>
+
+            <div class="piano-features">
+
+                <div class="feature">
+                    <span class="feature-icon">▥</span>
+                    <div>
+                        <h3>88 Keys</h3>
+                        <p>52 white & 36 black</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span class="feature-icon">♟</span>
+                    <div>
+                        <h3>3 Pedals</h3>
+                        <p>Soft, sostenuto, sustain</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span class="feature-icon">⚒</span>
+                    <div>
+                        <h3>Strings & Hammers</h3>
+                        <p>Produce a rich and dynamic sound</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- البطاقات الأربع في الأسفل -->
+        <div class="about-features">
+
+            <div class="feature-card">
+                <span>♡</span>
+                <div>
+                    <h3>Emotion</h3>
+                    <p>Express your feelings through music.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <span>✧</span>
+                <div>
+                    <h3>Creativity</h3>
+                    <p>Unlock your imagination and compose freely.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <span>♫</span>
+                <div>
+                    <h3>Art</h3>
+                    <p>A classical instrument with a lasting legacy.</p>
+                </div>
+            </div>
+
+            <div class="feature-card">
+                <span>✦</span>
+                <div>
+                    <h3>Inspiration</h3>
+                    <p>Every melody tells a unique story.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         4. قسم العازفين
+         كل بطاقة: صورة فقط، وعند مرور المؤشر تتسع وتظهر التفاصيل
+         ========================================== -->
+
+    <section class="pianists" id="pianists">
+
+        <div class="pianists-heading">
+            <h2>The Masters of Piano</h2>
+            <p>Discover the legends who shaped the world of piano music.</p>
+            <div class="heading-line"></div>
+        </div>
+
+        <div class="pianists-container">
+
+            <!-- بيتهوفن -->
+            <div class="pianist-card">
+
+                <div class="pianist-image">
+                    <img src="assets/images/بطاقة بورتريه كلاسيكية لبيتهوفن.png" alt="Beethoven">
+                </div>
+
+                <div class="pianist-details">
+                    <h3>Ludwig van Beethoven</h3>
+                    <p class="years">1770 – 1827</p>
+                    <p class="pianist-bio">
+                        A German composer and pianist who transformed
+                        classical music with his powerful and emotional compositions.
+                    </p>
+
+                    <div class="small-line"></div>
+
+                    <h4>Famous Works</h4>
+                    <ul>
+                        <li>♫ Für Elise</li>
+                        <li>♫ Moonlight Sonata</li>
+                    </ul>
+
+                    <audio controls>
+                        <source src="assets/Beeth.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+
+            </div>
+
+            <!-- شوبان -->
+            <div class="pianist-card">
+
+                <div class="pianist-image">
+                    <img src="assets/images/ملصق بورتريه فريدريك شوبان الأنيق.png" alt="Chopin">
+                </div>
+
+                <div class="pianist-details">
+                    <h3>🇵🇱 Frédéric Chopin</h3>
+                    <p class="years">1810 – 1849</p>
+                    <p class="pianist-bio">
+                        A Polish composer and pianist
+                        His music remains a symbol of romantic elegance.
+                    </p>
+
+                    <div class="small-line"></div>
+
+                    <h4>Famous Works</h4>
+                    <ul>
+                        <li>♫ Nocturnes</li>
+                        <li>♫ Fantaisie-Impromptu</li>
+                    </ul>
+
+                    <audio controls>
+                        <source src="assets/Cho.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+
+            </div>
+
+            <!-- موزارت -->
+            <div class="pianist-card">
+
+                <div class="pianist-image">
+                    <img src="assets/images/ملصق موزارت الأنيق بعلم النمسا.png" alt="Mozart">
+                </div>
+
+                <div class="pianist-details">
+                    <h3>Amadeus Mozart</h3>
+                    <p class="years">1756 – 1791</p>
+                    <p class="pianist-bio">
+                        An Austrian musical genius who began composing
+                        at a young age.
+                    </p>
+
+                    <div class="small-line"></div>
+
+                    <h4>Famous Works</h4>
+                    <ul>
+                        <li>♫ Turkish March</li>
+                        <li>♫ Piano Sonata No. 16</li>
+                    </ul>
+
+                    <audio controls>
+                        <source src="assets/Mozart.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+
+            </div>
+
+            <!-- ديبوسي -->
+            <div class="pianist-card">
+
+                <div class="pianist-image">
+                    <img src="assets/images/كلود ديبوسي_ بورتريه كلاسيكي أنيق.png" alt="Debussy">
+                </div>
+
+                <div class="pianist-details">
+                    <h3>🇫🇷 Claude Debussy</h3>
+                    <p class="years">1862 – 1918</p>
+                    <p class="pianist-bio">
+                        A French composer who transformed classical music
+                        through his unique use of harmony
+                    </p>
+
+                    <div class="small-line"></div>
+
+                    <h4>Famous Works</h4>
+                    <ul>
+                        <li>♫ Clair de Lune</li>
+                    </ul>
+
+                    <audio controls>
+                        <source src="assets/Ded.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+
+            </div>
+
+            <!-- إيناودي -->
+            <div class="pianist-card">
+
+                <div class="pianist-image">
+                    <img src="assets/images/ملصق موسيقي أنيق للودوفيكو إيناودي.png" alt="Ludovico Einaudi">
+                </div>
+
+                <div class="pianist-details">
+                    <h3>🇮🇹 Ludovico Einaudi</h3>
+                    <p class="years">1955 – Present</p>
+                    <p class="pianist-bio">An Italian pianist and composer known for his emotional .</p>
+
+                    <div class="small-line"></div>
+
+                    <h4>Famous Works</h4>
+                    <ul>
+                        <li>♫ Nuvole Bianche</li>
+                        <li>♫ Experience</li>
+                    </ul>
+
+                    <audio controls>
+                        <source src="assets/Now.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         5. قسم أنواع البيانو (الكتاب الذي تُقلَّب أوراقه)
+         الفكرة: أزرار radio مخفية + أوراق تدور حسب الزر المختار (التفاصيل في CSS)
+         ========================================== -->
+
+    <section class="types-section" id="types">
+
+        <div class="types-heading">
+            <h2>Discover the Types of Piano</h2>
+            <p>Explore the beauty and uniqueness of every piano.</p>
+            <div class="heading-line"></div>
+        </div>
+
+        <div class="book-container">
+
+            <!-- صورة الكتاب المفتوح (الخلفية) -->
+            <img src="assets/images/كتاب عتيق مفتوح بزخارف ذهبية.png" alt="Open Book">
+
+            <!-- أزرار الاختيار المخفية: هي التي تتحكم بالتقليب -->
+            <input type="radio" name="piano" id="t1" checked>
+            <input type="radio" name="piano" id="t2">
+            <input type="radio" name="piano" id="t3">
+            <input type="radio" name="piano" id="t4">
+
+            <!-- الصفحة اليسرى الثابتة (Grand) -->
+            <div class="bk-base">
+                <div class="bk-lpage">
+                    <h2>Types of Piano</h2>
+                    <img class="bk-main" src="assets/images/بيانو ياماها فاخر بإضاءة دافئة.png" alt="Grand Piano">
+                    <h3>Grand Piano</h3>
+                    <div class="bk-thumbs">
+                        <label for="t1" class="bk-thumb active"><img src="assets/images/1.png" alt="Grand Piano"></label>
+                        <label for="t2" class="bk-thumb"><img src="assets/images/2.png" alt="Upright Piano"></label>
+                        <label for="t3" class="bk-thumb"><img src="assets/images/3.png" alt="Digital Piano"></label>
+                        <label for="t4" class="bk-thumb"><img src="assets/images/4.png" alt="Hybrid Piano"></label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ورقة 1: وجهها = معلومات Grand ، ظهرها = الصفحة اليسرى لـ Upright -->
+            <div class="bk-leaf bk-leaf1">
+                <div class="bk-face bk-front">
+                    <div class="bk-rpage">
+                        <h2>About the Grand Piano</h2>
+                        <p>The Grand Piano is one of the most beautiful and powerful musical instruments. It is known for its rich sound and elegant design.</p>
+                        <h3>✦ Key Features</h3>
+                        <ul>
+                            <li>Rich and powerful sound.</li>
+                            <li>Wide dynamic range.</li>
+                            <li>Responsive to the player's touch.</li>
+                            <li>Elegant design.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bk-face bk-back">
+                    <div class="bk-lpage">
+                        <h2>Types of Piano</h2>
+                        <img class="bk-main" src="assets/images/up.png" alt="Upright Piano">
+                        <h3>Upright Piano</h3>
+                        <div class="bk-thumbs">
+                            <label for="t1" class="bk-thumb"><img src="assets/images/1.png" alt="Grand Piano"></label>
+                            <label for="t2" class="bk-thumb active"><img src="assets/images/2.png" alt="Upright Piano"></label>
+                            <label for="t3" class="bk-thumb"><img src="assets/images/3.png" alt="Digital Piano"></label>
+                            <label for="t4" class="bk-thumb"><img src="assets/images/4.png" alt="Hybrid Piano"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ورقة 2: وجهها = Upright ، ظهرها = يسار Digital -->
+            <div class="bk-leaf bk-leaf2">
+                <div class="bk-face bk-front">
+                    <div class="bk-rpage">
+                        <h2>About the Upright Piano</h2>
+                        <p>The Upright Piano has vertical strings and a compact design, which makes it perfect for homes and schools.</p>
+                        <h3>✦ Key Features</h3>
+                        <ul>
+                            <li>Compact, space-saving size.</li>
+                            <li>Affordable and practical.</li>
+                            <li>Great for learning and practice.</li>
+                            <li>Warm and pleasant tone.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bk-face bk-back">
+                    <div class="bk-lpage">
+                        <h2>Types of Piano</h2>
+                        <img class="bk-main" src="assets/images/gg.png" alt="Digital Piano">
+                        <h3>Digital Piano</h3>
+                        <div class="bk-thumbs">
+                            <label for="t1" class="bk-thumb"><img src="assets/images/1.png" alt="Grand Piano"></label>
+                            <label for="t2" class="bk-thumb"><img src="assets/images/2.png" alt="Upright Piano"></label>
+                            <label for="t3" class="bk-thumb active"><img src="assets/images/3.png" alt="Digital Piano"></label>
+                            <label for="t4" class="bk-thumb"><img src="assets/images/4.png" alt="Hybrid Piano"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ورقة 3: وجهها = Digital ، ظهرها = يسار Hybrid -->
+            <div class="bk-leaf bk-leaf3">
+                <div class="bk-face bk-front">
+                    <div class="bk-rpage">
+                        <h2>About the Digital Piano</h2>
+                        <p>The Digital Piano reproduces the sound of a piano electronically and comes with many modern features.</p>
+                        <h3>✦ Key Features</h3>
+                        <ul>
+                            <li>Headphones and volume control.</li>
+                            <li>Portable and low maintenance.</li>
+                            <li>Never needs tuning.</li>
+                            <li>Built-in sounds and recording.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bk-face bk-back">
+                    <div class="bk-lpage">
+                        <h2>Types of Piano</h2>
+                        <img class="bk-main" src="assets/images/hy.png" alt="Hybrid Piano">
+                        <h3>Hybrid Piano</h3>
+                        <div class="bk-thumbs">
+                            <label for="t1" class="bk-thumb"><img src="assets/images/1.png" alt="Grand Piano"></label>
+                            <label for="t2" class="bk-thumb"><img src="assets/images/2.png" alt="Upright Piano"></label>
+                            <label for="t3" class="bk-thumb"><img src="assets/images/3.png" alt="Digital Piano"></label>
+                            <label for="t4" class="bk-thumb active"><img src="assets/images/4.png" alt="Hybrid Piano"></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ورقة 4: وجه فقط = Hybrid (آخر صفحة) -->
+            <div class="bk-leaf bk-leaf4">
+                <div class="bk-face bk-front">
+                    <div class="bk-rpage">
+                        <h2>About the Hybrid Piano</h2>
+                        <p>The Hybrid Piano combines the touch of an acoustic piano with modern digital technology.</p>
+                        <h3>✦ Key Features</h3>
+                        <ul>
+                            <li>Real acoustic key action.</li>
+                            <li>Digital sound engine.</li>
+                            <li>Silent practice mode.</li>
+                            <li>The best of both worlds.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         6. قسم المشاركات (شريط الفيديوهات)
+         ========================================== -->
+
+    <section class="community" id="masterpieces">
+
+        <div class="community-heading">
+            <h2>Share Your Performance</h2>
+            <p>Discover beautiful performances shared by piano lovers.</p>
+        </div>
+
+        <!-- الشريط: زر سابق + بطاقات الفيديو + زر تالٍ -->
+        <div class="carousel-container">
+
+            <button class="carousel-btn prev-btn" id="prevVideo">&#10094;</button>
+
+            <div class="video-carousel" id="videoCarousel">
+
+                <!-- فيديو 1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <video controls playsinline preload="metadata">
+                            <source src="assets/vid/28.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3>Für Elise</h3>
+                        <p>♙ Sarah Williams</p>
+                        <span>♫ Ludwig van Beethoven</span>
+                    </div>
+                    <div class="video-actions">
+                        <button class="like-button">♡ Like</button>
+                        <button class="comment-button">◯ Comment</button>
+                        <button class="share-button">↗ Share</button>
+                    </div>
+                </div>
+
+                <!-- فيديو 2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <video controls playsinline preload="metadata">
+                            <source src="assets/vid/5825805558552207829.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3>Moonlight Sonata</h3>
+                        <p>♙ Emma Brown</p>
+                        <span>♫ Ludwig van Beethoven</span>
+                    </div>
+                    <div class="video-actions">
+                        <button class="like-button">♡ Like</button>
+                        <button class="comment-button">◯ Comment</button>
+                        <button class="share-button">↗ Share</button>
+                    </div>
+                </div>
+
+                <!-- فيديو 3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <video controls playsinline preload="metadata">
+                            <source src="assets/vid/2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3>River Flows in You</h3>
+                        <p>♙ Olivia Smith</p>
+                        <span>♫ Yiruma</span>
+                    </div>
+                    <div class="video-actions">
+                        <button class="like-button">♡ Like</button>
+                        <button class="comment-button">◯ Comment</button>
+                        <button class="share-button">↗ Share</button>
+                    </div>
+                </div>
+
+                <!-- فيديو 4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <video controls playsinline preload="metadata">
+                            <source src="assets/vid/1.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3>Clair de Lune</h3>
+                        <p>♙ Omar Miller</p>
+                        <span>♫ Claude Debussy</span>
+                    </div>
+                    <div class="video-actions">
+                        <button class="like-button">♡ Like</button>
+                        <button class="comment-button">◯ Comment</button>
+                        <button class="share-button">↗ Share</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-btn next-btn" id="nextVideo">&#10095;</button>
+
+        </div>
+
+        <!-- نقاط المؤشر (تُنشأ بالـ JavaScript) -->
+        <div class="carousel-dots" id="carouselDots"></div>
+
+        <!-- زر رفع عزف جديد -->
+        <div class="share-bottom">
+            <p>Have a beautiful performance to share?</p>
+            <a href="#upload" class="share-btn">↑ Upload Your Performance</a>
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         7. البيانو التفاعلي (Play Mode / Learn Mode)
+         المفاتيح تُبنى بالـ JavaScript داخل #pianoKeyboard
+         ========================================== -->
+
+    <section class="virtual-piano" id="play">
+
+        <div class="piano-heading">
+            <h2>Play the Piano</h2>
+            <p>Try it yourself! Click the keys or use your keyboard (A–L).</p>
+        </div>
+
+        <!-- التبديل بين وضع اللعب ووضع التعلّم -->
+        <div class="piano-controls">
+            <button id="playMode" class="mode-btn active">▶ Play Mode</button>
+            <button id="learnMode" class="mode-btn">♬ Learn Mode</button>
+        </div>
+
+        <!-- اختيار الأغنية (يظهر في وضع التعلّم فقط) -->
+        <div class="song-controls" id="songControls">
+
+            <select id="songSelect">
+                <option value="london">London Bridge Is Falling Down</option>
+                <option value="twinkle">Twinkle Twinkle Little Star</option>
+                <option value="frere">Frère Jacques</option>
+            </select>
+
+            <button id="startSong">Start Learning</button>
+            <button id="restartSong">↻ Restart</button>
+
+        </div>
+
+        <!-- رسالة نهاية الأغنية (فارغة حتى تنتهي الأغنية) -->
+        <p class="current-note" id="currentNote"></p>
+
+        <div class="piano-keyboard" id="pianoKeyboard"></div>
+
+        <div class="piano-guide">
+
+            <div>
+                <span>⌨</span>
+                <div>
+                    <h4>Keyboard Guide</h4>
+                    <p>Use keys A–L on your keyboard to play.</p>
+                </div>
+            </div>
+
+            <div>
+                <span>✧</span>
+                <div>
+                    <h4>Did You Know?</h4>
+                    <p>Every piano key produces a unique musical note.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         8. الفوتر (التواصل + حقوق النشر)
+         ========================================== -->
+
+    <footer class="piano-footer">
+
+        <div class="footer-content" id="contact">
+
+            <div class="footer-brand">
+                <img src="assets/images/أيقونة بيانو فاخر بني وذهبي.png" alt="Piano Logo">
+                <h2>Piano World</h2>
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <a href="mailto:pianoworld@gmail.com">✉ pianoworld@gmail.com</a>
+
+                <!-- أيقونات التواصل الاجتماعي -->
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://t.me/raghad_alqayid" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Piano World. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- كود البيانو والشريط (يوضع في الآخر بعد تحميل الصفحة) -->
+    <script src="piano.js"></script>
+
+</body>
+
+</html>

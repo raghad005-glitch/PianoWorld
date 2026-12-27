@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Piano World - User Management</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="users-section">
+
+        <div class="users-heading">
+
+            <h2>Piano World</h2>
+
+            <h3>User Management</h3>
+
+            <p>Manage Piano World community members.</p>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+        <div class="user-form">
+
+            <input type="text" id="userName"
+                   placeholder="Enter your name">
+
+            <input type="email" id="userEmail"
+                   placeholder="Enter your email">
+
+            <button id="addUser">
+                <i class="fa-solid fa-plus"></i> Add
+            </button>
+
+        </div>
+
+        <input type="text" id="searchUser"
+               placeholder="Search by name or email">
+
+        <div id="usersList"></div>
+
+        <a href="index.html" class="back-home">
+            <i class="fa-solid fa-arrow-left"></i> Back to Home
+        </a>
+
+    </section>
+
+    <script src="users.js"></script>
+
+</body>
+</html>
